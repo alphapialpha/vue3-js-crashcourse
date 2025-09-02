@@ -1,7 +1,7 @@
 # Vue.js Crash Course – Cheatsheet
 
 [![Vue.js](https://img.shields.io/badge/Vue.js-3.x-4FC08D?logo=vue.js)](https://vuejs.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://github.com/alphapialpha/vue3-js-crashcourse/blob/main/LICENSE)
 [![Made with ❤️](https://img.shields.io/badge/Made%20with-%E2%9D%A4-red)](#)
 
 A compact **Vue 3 crash course cheatsheet** with examples from Lection 1–10.  
